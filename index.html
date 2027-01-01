@@ -1,60 +1,78 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover Chimayo peppers, their history, culture and culinary traditions.">
-    <title>Chimayo Peppers | The Pepper Encyclopedia</title>
+    <meta name="description" content="Discover Chimayó chile: its northern New Mexico roots, distinctive flavor, and place in Southwestern cooking.">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>Chimayó Chile — A Taste of Northern New Mexico</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-
     <header class="hero">
-        <nav>
-            <a href="#peppers">Peppers</a>
-            <a href="#history">History</a>
-            <a href="#contact">Contact</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="wordmark" href="#" aria-label="Chimayó Chile home">FIELD<span>NOTES</span></a>
+            <div class="nav-links">
+                <a href="#peppers">The chile</a>
+                <a href="#history">Its place</a>
+                <a href="#contact">About</a>
+            </div>
         </nav>
 
-        <img src="jeswin-thomas-z_PfaGzeN9E-unsplash.jpg"
-             alt="Mexican-inspired food">
-
-        <h1>Chimayo Peppers</h1>
-        <p>The pepper encyclopedia</p>
+        <div class="hero-image">
+            <img src="jeswin-thomas-z_PfaGzeN9E-unsplash.jpg" alt="A richly spiced Southwestern meal">
+            <div class="hero-shade"></div>
+            <div class="hero-copy">
+                <p class="eyebrow">A northern New Mexico original</p>
+                <h1>Small chile.<br><em>Deep roots.</em></h1>
+                <p class="hero-intro">Meet Chimayó — a place, a pepper, and a flavor shaped by generations.</p>
+                <a class="text-link" href="#peppers">Discover the story <span aria-hidden="true">↓</span></a>
+            </div>
+            <span class="hero-caption">36°00′ N &nbsp; 105°56′ W</span>
+        </div>
     </header>
 
     <main>
-        <section class="main hidden" id="peppers">
-            <img src="chimayo-pepper2__27842.webp"
-                 alt="Chimayo chile peppers">
-            <p>
-                Chimayo peppers are a treasured variety of New Mexican
-                chile, known for their distinctive earthy flavour,
-                mild-to-medium heat, and rich red colour.
-                Traditionally grown in northern New Mexico, these
-                peppers are an essential ingredient in Southwestern
-                and Mexican-inspired cuisine.
-            </p>
+        <section class="story-section pepper-section hidden" id="peppers">
+            <div class="section-heading">
+                <p class="eyebrow">01 &mdash; The chile</p>
+                <h2>Rooted in the<br><em>high desert.</em></h2>
+            </div>
+            <div class="story-image pepper-image">
+                <img src="chimayo-pepper2__27842.webp" alt="Dried Chimayó chile peppers">
+                <span>Grown in the Española Valley</span>
+            </div>
+            <div class="story-copy">
+                <p class="lead">Some flavors can only come from somewhere.</p>
+                <p>Chimayó chile is a treasured New Mexican variety, known for its earthy warmth, rich red color, and gentle, lingering heat. Grown in the high desert of northern New Mexico, its character is as distinctive as the place it calls home.</p>
+                <p>It finds its way into red chile sauce, stews, and family recipes passed from one generation to the next.</p>
+                <div class="fact-row">
+                    <div><strong>01</strong><span>Distinctly earthy</span></div>
+                    <div><strong>02</strong><span>Gently warming</span></div>
+                    <div><strong>03</strong><span>Locally rooted</span></div>
+                </div>
+            </div>
         </section>
 
-        <section class="main2 hidden" id="history">
-            <img src="richard-hedrick-hQCO3P91Zx0-unsplash.jpg"
-                 alt="Santuario de Chimayo">
-
-            <p>
-                The Santuario de Chimayo is a historic Catholic shrine
-                located in Chimayo, New Mexico. Built in the early
-                19th century, it is an important pilgrimage destination
-                known for its adobe architecture and cultural heritage.
-            </p>
+        <section class="place-section hidden" id="history">
+            <div class="place-image">
+                <img src="richard-hedrick-hQCO3P91Zx0-unsplash.jpg" alt="The historic Santuario de Chimayó">
+            </div>
+            <div class="place-copy">
+                <p class="eyebrow">02 &mdash; A sense of place</p>
+                <h2>More than<br><em>a name.</em></h2>
+                <p>In the foothills of the Sangre de Cristo Mountains, Chimayó’s traditions are woven into the land. The Santuario de Chimayó, an adobe shrine built in the early 19th century, remains a beloved place of pilgrimage and reflection.</p>
+                <p>Here, food, faith, and family carry the stories of a community forward.</p>
+                <a class="text-link dark-link" href="#contact">A note on Chimayó <span aria-hidden="true">↗</span></a>
+            </div>
         </section>
     </main>
 
     <footer id="contact">
-        <p>&copy; 2027 Chimayo Peppers. All rights reserved.</p>
+        <a class="wordmark footer-mark" href="#">FIELD<span>NOTES</span></a>
+        <p>A little field guide to Chimayó, New Mexico.</p>
+        <span>&copy; 2027 &nbsp; · &nbsp; Made with care</span>
     </footer>
-
 </body>
 </html>
